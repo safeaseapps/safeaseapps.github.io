@@ -23,7 +23,7 @@ th{color:var(--muted);font-weight:600;font-size:.9rem}a{color:var(--accent)}nav{
 <ul>
 <li>No account and no sign-in. Your games stay <b>on your phone</b>.</li>
 <li><b>Play nearby</b> connects two phones directly, encrypted, without internet and without a server of ours.</li>
-<li>The free version shows ads from <b>Google AdMob</b>. Premium and “Remove ads” are paid through Google Play.</li>
+<li>The free version shows ads from <b>Google AdMob</b>. The optional Premium subscription is paid through Google Play.</li>
 <li>No tracking or analytics of our own.</li>
 <li>The game is for people aged <b>13 and older</b>.</li>
 </ul></div>
@@ -44,12 +44,12 @@ th{color:var(--muted);font-weight:600;font-size:.9rem}a{color:var(--accent)}nav{
 <p>The game does not use your microphone, camera, contacts, photos, files, phone calls or SMS.</p>
 
 <h2>3. Play nearby</h2>
-<p>While the Play nearby page is open, phones close to you with the same page open can see the player name you chose. If you both agree to a match, the phones connect directly and exchange the player names, moves and clock times. The connection is encrypted and both phones show the same safety code. Nothing goes through a server of ours. Google Play services helps the phones find each other.</p>
+<p>While the Play nearby page is open, phones close to you with the same page open can see the player name you chose. If you both agree to a match, the phones connect directly and exchange the player names, moves, clock times and the short notes you may add when you ask for an undo. Notes are not saved, and you can hide the notes of the other player. The connection is encrypted and both phones show the same safety code. Nothing goes through a server of ours. Google Play services helps the phones find each other.</p>
 
 <h2>4. Services from other companies</h2>
 <table><tr><th>Service</th><th>What it involves</th></tr>
 <tr><td><b>Google AdMob</b> (ads, free version)</td><td>Google may collect device identifiers (such as the advertising ID), your IP address and approximate location derived from it, how you use the game and the ads, and diagnostics such as crashes, to show and measure ads and prevent fraud. This is encrypted while it is sent. Where the law requires it (for example in the EEA, UK and Switzerland), the game asks for your consent with Google’s consent form first, and you can change your choice under <b>Shop › Ad privacy choices</b>. Players aged 13 to 15 only get non-personalised ads. See <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>.</td></tr>
-<tr><td><b>Google Play Billing</b> (Premium, Remove ads)</td><td>Payments are handled entirely by Google Play. The game only learns what you own; we never see your card or bank details.</td></tr>
+<tr><td><b>Google Play Billing</b> (Premium subscription)</td><td>Payments are handled entirely by Google Play. The game only learns whether you have the subscription; we never see your card or bank details. To know until when it is paid, the game sends Google’s purchase code to our small service on Cloudflare, which asks Google for the end date and answers the game. The code does not contain your name, e-mail or payment details. Our service does not store it.</td></tr>
 <tr><td><b>Genuine-app check</b> (Google Play Integrity + our Cloudflare Workers service)</td><td>To stop copied or changed versions, the game may ask Google Play whether it is the genuine game. Our small service on Cloudflare receives Google’s sealed answer, the game’s package name and a random number. It does not receive your games or your player name, and keeps no records.</td></tr>
 <tr><td><b>AI friend</b> (optional)</td><td>You can choose to share a chess position with an AI app on your phone. In versions that offer “Connect my AI”, you can connect your own OpenRouter account: then the chess position and the messages you type go to OpenRouter and the AI you chose, under their own privacy policies. The connection key is stored encrypted on your phone. If you report an AI message, that message is sent to us so we can check it. Do not type personal information in the chat.</td></tr>
 </table>
